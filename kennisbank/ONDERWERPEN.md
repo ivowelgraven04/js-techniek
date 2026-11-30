@@ -32,22 +32,23 @@ elektra, EPDM als eigen dienst).
 | 18 | live 2026-11-27 | Lekkage op een plat dak opsporen: hoe gaat dat en wat kost het? | lekkage dak opsporen kosten | lekkage-en-schade | noodreparaties |
 | 19 | live 2026-11-28 | Wat kost onderhoud van een plat dak? | onderhoud plat dak kosten | kosten | dakwerken |
 | 20 | live 2026-11-29 | Blazen in een bitumen dak: waar komen ze vandaan? | blazen in bitumen dak | bitumen-en-platte-daken | dakwerken |
-| 21 | open | Wat kost een plat dak isoleren? | plat dak isoleren kosten | kosten | dakwerken |
-| 22 | open | Stormschade aan een plat dak: wat nu? | stormschade plat dak | lekkage-en-schade | noodreparaties |
-| 23 | open | Natte plek op het plafond onder een plat dak: waar zit het lek? | natte plek plafond plat dak | lekkage-en-schade | noodreparaties |
-| 24 | open | Wanneer moet een plat dak vervangen worden? | wanneer plat dak vervangen | bitumen-en-platte-daken | dakwerken |
-| 25 | open | Kan een nieuwe laag bitumen over de oude heen? | bitumen over oude dakbedekking | bitumen-en-platte-daken | dakwerken |
-| 26 | open | Lekkage bij een lichtkoepel: oorzaak en oplossing | lichtkoepel lekt | lekkage-en-schade | noodreparaties |
-| 27 | open | Wat kost een lekkende dakgoot repareren? | dakgoot repareren kosten | kosten | zinkwerk |
-| 28 | open | Welke garantie krijgt u op een nieuw plat dak? | garantie plat dak | bitumen-en-platte-daken | dakwerken |
-| 29 | open | Zinken dakrand of aluminium daktrim: wat is beter? | zinken dakrand | zinkwerk-en-goten | zinkwerk |
-| 30 | open | Hoe vaak moet een plat dak gecontroleerd worden? | plat dak controleren | bitumen-en-platte-daken | dakwerken |
-| 31 | open | Wat kost een plat dak van een aanbouw vervangen? | plat dak aanbouw vervangen kosten | kosten | dakwerken |
-| 32 | open | Daklekkage na zware regen: hoe kan dat? | lekkage na regen plat dak | lekkage-en-schade | noodreparaties |
-| 33 | open | SBS of APP bitumen: wat is het verschil? | sbs of app bitumen | bitumen-en-platte-daken | dakwerken |
-| 34 | open | Hemelwaterafvoer verstopt: wat kunt u zelf doen? | hemelwaterafvoer verstopt | zinkwerk-en-goten | zinkwerk |
-| 35 | open | Zonnepanelen op een plat dak: moet het dak eerst worden nagekeken? | zonnepanelen plat dak bitumen | bitumen-en-platte-daken | dakwerken |
-| 36 | open | Dakbedekking voor een garage of schuur: waar let u op? | dakbedekking garage | bitumen-en-platte-daken | dakwerken |
-| 37 | open | Mos en vuil op een plat dak: schoonmaken of laten liggen? | plat dak schoonmaken | bitumen-en-platte-daken | dakwerken |
-| 38 | open | Lekkende naad in een zinken goot: solderen of vervangen? | zinken goot solderen | zinkwerk-en-goten | zinkwerk |
-| 39 | open | Wat controleert een dakdekker bij een inspectie van een plat dak? | inspectie plat dak | bitumen-en-platte-daken | dakwerken |
+| 21 | live 2026-11-30 | Wat kost een plat dak isoleren? | plat dak isoleren kosten | kosten | dakwerken |
+| 22 | open | Wat kost een lekkende dakgoot repareren? | dakgoot repareren kosten | kosten | zinkwerk |
+| 23 | open | Wanneer moet een plat dak vervangen worden? | wanneer plat dak vervangen | bitumen-en-platte-daken | dakwerken |
+| 24 | open | Stormschade aan een plat dak: wat nu? | stormschade plat dak | lekkage-en-schade | noodreparaties |
+| 25 | open | Natte plek op het plafond onder een plat dak: waar zit het lek? | natte plek plafond plat dak | lekkage-en-schade | noodreparaties |
+| 26 | open | Wat is dakleer en is het hetzelfde als bitumen? | dakleer vervangen | bitumen-en-platte-daken | dakwerken |
+| 27 | open | Kan een nieuwe laag bitumen over de oude heen? | bitumen over oude dakbedekking | bitumen-en-platte-daken | dakwerken |
+| 28 | open | Lekkage bij een lichtkoepel: oorzaak en oplossing | lichtkoepel lekt | lekkage-en-schade | noodreparaties |
+| 29 | open | Welke garantie krijgt u op een nieuw plat dak? | garantie plat dak | bitumen-en-platte-daken | dakwerken |
+| 30 | open | Zinken dakrand of aluminium daktrim: wat is beter? | zinken dakrand | zinkwerk-en-goten | zinkwerk |
+| 31 | open | Hoe vaak moet een plat dak gecontroleerd worden? | plat dak controleren | bitumen-en-platte-daken | dakwerken |
+| 32 | open | Wat kost een plat dak van een aanbouw vervangen? | plat dak aanbouw vervangen kosten | kosten | dakwerken |
+| 33 | open | Daklekkage na zware regen: hoe kan dat? | lekkage na regen plat dak | lekkage-en-schade | noodreparaties |
+| 34 | open | SBS of APP bitumen: wat is het verschil? | sbs of app bitumen | bitumen-en-platte-daken | dakwerken |
+| 35 | open | Hemelwaterafvoer verstopt: wat kunt u zelf doen? | hemelwaterafvoer verstopt | zinkwerk-en-goten | zinkwerk |
+| 36 | open | Zonnepanelen op een plat dak: moet het dak eerst worden nagekeken? | zonnepanelen plat dak bitumen | bitumen-en-platte-daken | dakwerken |
+| 37 | open | Dakbedekking voor een garage of schuur: waar let u op? | dakbedekking garage | bitumen-en-platte-daken | dakwerken |
+| 38 | open | Mos en vuil op een plat dak: schoonmaken of laten liggen? | plat dak schoonmaken | bitumen-en-platte-daken | dakwerken |
+| 39 | open | Lekkende naad in een zinken goot: solderen of vervangen? | zinken goot solderen | zinkwerk-en-goten | zinkwerk |
+| 40 | open | Wat controleert een dakdekker bij een inspectie van een plat dak? | inspectie plat dak | bitumen-en-platte-daken | dakwerken |
