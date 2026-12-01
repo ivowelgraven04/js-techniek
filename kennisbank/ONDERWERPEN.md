@@ -33,7 +33,7 @@ elektra, EPDM als eigen dienst).
 | 19 | live 2026-11-28 | Wat kost onderhoud van een plat dak? | onderhoud plat dak kosten | kosten | dakwerken |
 | 20 | live 2026-11-29 | Blazen in een bitumen dak: waar komen ze vandaan? | blazen in bitumen dak | bitumen-en-platte-daken | dakwerken |
 | 21 | live 2026-11-30 | Wat kost een plat dak isoleren? | plat dak isoleren kosten | kosten | dakwerken |
-| 22 | open | Wat kost een lekkende dakgoot repareren? | dakgoot repareren kosten | kosten | zinkwerk |
+| 22 | live 2026-12-01 | Wat kost een lekkende dakgoot repareren? | dakgoot repareren kosten | kosten | zinkwerk |
 | 23 | open | Wanneer moet een plat dak vervangen worden? | wanneer plat dak vervangen | bitumen-en-platte-daken | dakwerken |
 | 24 | open | Stormschade aan een plat dak: wat nu? | stormschade plat dak | lekkage-en-schade | noodreparaties |
 | 25 | open | Natte plek op het plafond onder een plat dak: waar zit het lek? | natte plek plafond plat dak | lekkage-en-schade | noodreparaties |
