@@ -37,7 +37,7 @@ elektra, EPDM als eigen dienst).
 | 23 | live 2026-12-02 | Wanneer moet een plat dak vervangen worden? | wanneer plat dak vervangen | bitumen-en-platte-daken | dakwerken |
 | 24 | live 2026-12-03 | Stormschade aan een plat dak: wat nu? | stormschade plat dak | lekkage-en-schade | noodreparaties |
 | 25 | live 2026-12-04 | Natte plek op het plafond onder een plat dak: waar zit het lek? | natte plek plafond plat dak | lekkage-en-schade | noodreparaties |
-| 26 | open | Wat is dakleer en is het hetzelfde als bitumen? | dakleer vervangen | bitumen-en-platte-daken | dakwerken |
+| 26 | live 2026-12-05 | Wat is dakleer en is het hetzelfde als bitumen? | dakleer vervangen | bitumen-en-platte-daken | dakwerken |
 | 27 | open | Kan een nieuwe laag bitumen over de oude heen? | bitumen over oude dakbedekking | bitumen-en-platte-daken | dakwerken |
 | 28 | open | Lekkage bij een lichtkoepel: oorzaak en oplossing | lichtkoepel lekt | lekkage-en-schade | noodreparaties |
 | 29 | open | Welke garantie krijgt u op een nieuw plat dak? | garantie plat dak | bitumen-en-platte-daken | dakwerken |
