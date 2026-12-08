@@ -40,7 +40,7 @@ elektra, EPDM als eigen dienst).
 | 26 | live 2026-12-05 | Wat is dakleer en is het hetzelfde als bitumen? | dakleer vervangen | bitumen-en-platte-daken | dakwerken |
 | 27 | live 2026-12-06 | Kan een nieuwe laag bitumen over de oude heen? | bitumen over oude dakbedekking | bitumen-en-platte-daken | dakwerken |
 | 28 | live 2026-12-07 | Lekkage bij een lichtkoepel: oorzaak en oplossing | lichtkoepel lekt | lekkage-en-schade | noodreparaties |
-| 41 | open | Wat is een onderlaag bij bitumen dakbedekking en waarom wordt die gespijkerd? | onderlaag dakbedekking | bitumen-en-platte-daken | dakwerken |
+| 41 | live 2026-12-08 | Wat is een onderlaag bij bitumen dakbedekking en waarom wordt die gespijkerd? | onderlaag dakbedekking | bitumen-en-platte-daken | dakwerken |
 | 42 | open | Hoe wordt bitumen bij de dakrand afgewerkt? | bitumen dakrand afwerken | bitumen-en-platte-daken | dakwerken |
 | 29 | open | Welke garantie krijgt u op een nieuw plat dak? | garantie plat dak | bitumen-en-platte-daken | dakwerken |
 | 30 | open | Zinken dakrand of aluminium daktrim: wat is beter? | zinken dakrand | zinkwerk-en-goten | zinkwerk |
