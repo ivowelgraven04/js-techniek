@@ -42,7 +42,7 @@ elektra, EPDM als eigen dienst).
 | 28 | live 2026-12-07 | Lekkage bij een lichtkoepel: oorzaak en oplossing | lichtkoepel lekt | lekkage-en-schade | noodreparaties |
 | 41 | live 2026-12-08 | Wat is een onderlaag bij bitumen dakbedekking en waarom wordt die gespijkerd? | onderlaag dakbedekking | bitumen-en-platte-daken | dakwerken |
 | 42 | live 2026-12-09 | Hoe wordt bitumen bij de dakrand afgewerkt? | bitumen dakrand afwerken | bitumen-en-platte-daken | dakwerken |
-| 29 | open | Welke garantie krijgt u op een nieuw plat dak? | garantie plat dak | bitumen-en-platte-daken | dakwerken |
+| 29 | live 2026-12-10 | Welke garantie krijgt u op een nieuw plat dak? | garantie plat dak | bitumen-en-platte-daken | dakwerken |
 | 30 | open | Zinken dakrand of aluminium daktrim: wat is beter? | zinken dakrand | zinkwerk-en-goten | zinkwerk |
 | 31 | open | Hoe vaak moet een plat dak gecontroleerd worden? | plat dak controleren | bitumen-en-platte-daken | dakwerken |
 | 32 | open | Wat kost een plat dak van een aanbouw vervangen? | plat dak aanbouw vervangen kosten | kosten | dakwerken |
