@@ -45,7 +45,7 @@ elektra, EPDM als eigen dienst).
 | 29 | live 2026-12-10 | Welke garantie krijgt u op een nieuw plat dak? | garantie plat dak | bitumen-en-platte-daken | dakwerken |
 | 30 | live 2026-12-11 | Zinken dakrand of aluminium daktrim: wat is beter? | zinken dakrand | zinkwerk-en-goten | zinkwerk |
 | 31 | live 2026-12-12 | Hoe vaak moet een plat dak gecontroleerd worden? | plat dak controleren | bitumen-en-platte-daken | dakwerken |
-| 32 | open | Wat kost een plat dak van een aanbouw vervangen? | plat dak aanbouw vervangen kosten | kosten | dakwerken |
+| 32 | live 2026-12-13 | Wat kost een plat dak van een aanbouw vervangen? | plat dak aanbouw vervangen kosten | kosten | dakwerken |
 | 33 | open | Daklekkage na zware regen: hoe kan dat? | lekkage na regen plat dak | lekkage-en-schade | noodreparaties |
 | 34 | open | SBS of APP bitumen: wat is het verschil? | sbs of app bitumen | bitumen-en-platte-daken | dakwerken |
 | 35 | open | Hemelwaterafvoer verstopt: wat kunt u zelf doen? | hemelwaterafvoer verstopt | zinkwerk-en-goten | zinkwerk |
