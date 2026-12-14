@@ -46,11 +46,14 @@ elektra, EPDM als eigen dienst).
 | 30 | live 2026-12-11 | Zinken dakrand of aluminium daktrim: wat is beter? | zinken dakrand | zinkwerk-en-goten | zinkwerk |
 | 31 | live 2026-12-12 | Hoe vaak moet een plat dak gecontroleerd worden? | plat dak controleren | bitumen-en-platte-daken | dakwerken |
 | 32 | live 2026-12-13 | Wat kost een plat dak van een aanbouw vervangen? | plat dak aanbouw vervangen kosten | kosten | dakwerken |
-| 33 | open | Daklekkage na zware regen: hoe kan dat? | lekkage na regen plat dak | lekkage-en-schade | noodreparaties |
+| 33 | live 2026-12-14 | Daklekkage na zware regen: hoe kan dat? | lekkage na regen plat dak | lekkage-en-schade | noodreparaties |
 | 34 | open | SBS of APP bitumen: wat is het verschil? | sbs of app bitumen | bitumen-en-platte-daken | dakwerken |
+| 43 | open | Bitumen branden of lijmen: wat is beter? | dakleer branden of lijmen | bitumen-en-platte-daken | dakwerken |
+| 44 | open | Lekkage bij een dakkapel opsporen: waar zit het lek? | lekkage dakkapel opsporen | lekkage-en-schade | noodreparaties |
 | 35 | open | Hemelwaterafvoer verstopt: wat kunt u zelf doen? | hemelwaterafvoer verstopt | zinkwerk-en-goten | zinkwerk |
 | 36 | open | Zonnepanelen op een plat dak: moet het dak eerst worden nagekeken? | zonnepanelen plat dak bitumen | bitumen-en-platte-daken | dakwerken |
 | 37 | open | Dakbedekking voor een garage of schuur: waar let u op? | dakbedekking garage | bitumen-en-platte-daken | dakwerken |
 | 38 | open | Mos en vuil op een plat dak: schoonmaken of laten liggen? | plat dak schoonmaken | bitumen-en-platte-daken | dakwerken |
 | 39 | open | Lekkende naad in een zinken goot: solderen of vervangen? | zinken goot solderen | zinkwerk-en-goten | zinkwerk |
 | 40 | open | Wat controleert een dakdekker bij een inspectie van een plat dak? | inspectie plat dak | bitumen-en-platte-daken | dakwerken |
+| 45 | open | Condens in een lichtkoepel: is dat een lekkage? | condens in lichtkoepel | lekkage-en-schade | dakwerken |
