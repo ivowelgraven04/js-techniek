@@ -47,7 +47,7 @@ elektra, EPDM als eigen dienst).
 | 31 | live 2026-12-12 | Hoe vaak moet een plat dak gecontroleerd worden? | plat dak controleren | bitumen-en-platte-daken | dakwerken |
 | 32 | live 2026-12-13 | Wat kost een plat dak van een aanbouw vervangen? | plat dak aanbouw vervangen kosten | kosten | dakwerken |
 | 33 | live 2026-12-14 | Daklekkage na zware regen: hoe kan dat? | lekkage na regen plat dak | lekkage-en-schade | noodreparaties |
-| 34 | open | SBS of APP bitumen: wat is het verschil? | sbs of app bitumen | bitumen-en-platte-daken | dakwerken |
+| 34 | live 2026-12-15 | SBS of APP bitumen: wat is het verschil? | sbs of app bitumen | bitumen-en-platte-daken | dakwerken |
 | 43 | open | Bitumen branden of lijmen: wat is beter? | dakleer branden of lijmen | bitumen-en-platte-daken | dakwerken |
 | 44 | open | Lekkage bij een dakkapel opsporen: waar zit het lek? | lekkage dakkapel opsporen | lekkage-en-schade | noodreparaties |
 | 35 | open | Hemelwaterafvoer verstopt: wat kunt u zelf doen? | hemelwaterafvoer verstopt | zinkwerk-en-goten | zinkwerk |
