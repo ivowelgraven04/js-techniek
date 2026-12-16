@@ -347,16 +347,10 @@ def formulier(slug: str, type_werk: str, kop: str, tekst: str, knop: str) -> str
               <input type="text" name="naam" required autocomplete="name" placeholder="Jan Jansen">
             </label>
 
-            <div class="field-row">
-              <label class="field">
-                <span>Telefoonnummer</span>
-                <input type="tel" name="telefoon" required autocomplete="tel" inputmode="tel" placeholder="06 12 34 56 78">
-              </label>
-              <label class="field">
-                <span>Postcode</span>
-                <input type="text" name="postcode" required autocomplete="postal-code" placeholder="1781 AA" maxlength="8">
-              </label>
-            </div>
+            <label class="field">
+              <span>Telefoonnummer</span>
+              <input type="tel" name="telefoon" required autocomplete="tel" inputmode="tel" placeholder="06 12 34 56 78">
+            </label>
 
             <div class="assure">
 {assure}
@@ -648,7 +642,7 @@ def plaatspagina(p: dict) -> str:
     out += formulier(
         slug, "plaats",
         kop="Laat uw nummer achter, Jonathan belt u terug",
-        tekst=("Kunt u nu niet bellen? Vul deze drie velden in. Jonathan belt u zo snel mogelijk terug "
+        tekst=("Kunt u nu niet bellen? Vul uw naam en nummer in. Jonathan belt u zo snel mogelijk terug "
                "tijdens onze bereikbare uren en plant direct een moment in om te komen kijken."),
         knop="Bel mij terug over mijn dak",
     )
@@ -774,7 +768,7 @@ def vervangpagina() -> str:
     out += formulier(
         slug, "vervangen",
         kop="Laat uw nummer achter voor een afspraak",
-        tekst=("Vul deze drie velden in. Jonathan belt u zo snel mogelijk terug tijdens onze bereikbare uren "
+        tekst=("Vul uw naam en nummer in. Jonathan belt u zo snel mogelijk terug tijdens onze bereikbare uren "
                "en plant een moment in om uw dak te bekijken."),
         knop="Bel mij terug over een nieuw dak",
     )
@@ -808,6 +802,191 @@ def vervangpagina() -> str:
 
 
 # ---------------------------------------------------------------------------
+# Zoektermpagina's (16-12-2026): kop = zoekterm, net als de plaatspagina's.
+# Doel: kwaliteitsscore van 3 naar 7 op de lekkage- en vervangzoekwoorden.
+# ---------------------------------------------------------------------------
+LEKKAGE_SIGNALEN = [
+    ("Vochtplek op het plafond", "Een gele of bruine kring die groter wordt na een regenbui. Vaak zit het lek niet recht boven de plek."),
+    ("Water op zolder of in de aanbouw", "Druppels langs een balk, een natte isolatieplaat of water bij de lichtkoepel."),
+    ("Scheurtjes of blazen in de bedekking", "Bitumen dat bros is geworden, opbolt of loslaat bij de naden en randen."),
+    ("Waterplassen die blijven staan", "Water dat dagen blijft liggen drukt op de naden en vindt uiteindelijk een weg naar binnen."),
+    ("Lekkende afvoer of dakrand", "Een verstopte uitloop of een losse daktrim laat water achter de bedekking lopen."),
+    ("Schade na een storm", "Losgewaaide randen of een beschadigde lichtkoepel. Hoe eerder gerepareerd, hoe kleiner de schade."),
+]
+
+ZOEKTERMPAGINAS = [
+    dict(slug="daklekkage-repareren", soort="lekkage", term="Daklekkage repareren",
+         h1="Daklekkage repareren in Den Helder en omgeving",
+         lead=("Daklekkage repareren aan uw platte dak? Jonathan komt zelf, zoekt waar het water echt "
+               "binnenkomt en staat binnen 24 uur op uw dak. U krijgt een diagnose, een prijs en de doorlooptijd."),
+         wa="Hallo, ik wil een daklekkage laten repareren. Mijn adres: ",
+         faq1=("Hoe snel kunnen jullie mijn daklekkage repareren?",
+               "Binnen 24 uur staan we op uw dak met een diagnose, een prijs en de doorlooptijd. Is het een "
+               "kleine reparatie, dan lukt die vaak meteen. Blijkt de dakbedekking op, dan hoort u dat eerlijk. "
+               "Dat het lek binnen 24 uur verholpen is, beloven we dus niet vooraf.")),
+    dict(slug="lekkage-dak", soort="lekkage", term="Lekkage dak",
+         h1="Lekkage dak? Hulp in Den Helder en omgeving",
+         lead=("Lekkage aan uw platte dak? Jonathan komt zelf kijken en staat binnen 24 uur op uw dak. "
+               "U krijgt een diagnose, een prijs en de doorlooptijd, zodat u weet waar u aan toe bent."),
+         wa="Hallo, ik heb een lekkage aan mijn dak. Mijn adres: ",
+         faq1=("Wat moet ik doen bij een lekkage aan mijn dak?",
+               "Zet een emmer onder de lekkage, haal spullen weg en maak als het kan een foto van de plek binnen "
+               "en buiten. Stuur die via WhatsApp of bel direct. Binnen 24 uur staan we op uw dak met een "
+               "diagnose, een prijs en de doorlooptijd. Ga bij regen of wind niet zelf het dak op.")),
+    dict(slug="dakbedekking-vervangen", soort="vervangen", term="Dakbedekking vervangen",
+         h1="Dakbedekking vervangen in Den Helder en omgeving",
+         lead=("Dakbedekking vervangen op uw platte dak? Jonathan komt zelf kijken, zegt eerlijk of vervangen "
+               "echt nodig is en geeft u vooraf een vaste prijs."),
+         wa="Hallo, ik wil de dakbedekking van mijn platte dak laten vervangen. Mijn adres: ",
+         faq1=("Wanneer moet de dakbedekking vervangen worden?",
+               "Als het steeds op nieuwe plekken lekt, als de toplaag scheurt, opbolt of bros is, of als er "
+               "water blijft staan op een doorgezakte ondergrond. Jonathan kijkt eerst of repareren nog kan. "
+               "Vervangen adviseren we pas als de bedekking echt op is.")),
+    dict(slug="bitumen-dak-vervangen", soort="vervangen", term="Bitumen dak vervangen",
+         h1="Bitumen dak vervangen in Den Helder en omgeving",
+         lead=("Bitumen dak vervangen? Jonathan komt zelf kijken, bekijkt de oude bitumen en de ondergrond "
+               "en geeft u vooraf een vaste prijs. Met of zonder isolatie, u kiest."),
+         wa="Hallo, ik wil mijn bitumen dak laten vervangen. Mijn adres: ",
+         faq1=("Hoe lang gaat een bitumen dak mee?",
+               "Dat hangt af van de kwaliteit, de ligging en het onderhoud. Bros, gescheurd of opbollend bitumen "
+               "is een teken dat het tijd wordt. Jonathan zegt bij de inspectie eerlijk of vervangen nodig is of "
+               "dat een reparatie nog volstaat.")),
+    dict(slug="plat-dak-vervangen-den-helder", soort="vervangen", term="Plat dak vervangen",
+         h1="Plat dak vervangen in Den Helder en omgeving",
+         lead=("Plat dak vervangen? Jonathan komt zelf kijken, zegt eerlijk of vervangen echt nodig is "
+               "en geeft u vooraf een vaste prijs. Ook op een dakkapel, aanbouw of garage."),
+         wa="Hallo, ik wil mijn platte dak laten vervangen. Mijn adres: ",
+         faq1=("Wat komt er kijken bij een plat dak vervangen?",
+               "De oude bedekking gaat eraf, de ondergrond wordt gecontroleerd en waar nodig hersteld, en de "
+               "nieuwe bedekking gaat erop, inclusief randen en afwerking. Isoleren kan in dezelfde ronde. "
+               "U krijgt vooraf een vaste prijs en de doorlooptijd.")),
+]
+
+
+def signalen(kop: str, intro: str) -> str:
+    items = "\n".join(f"""          <article class="sign">
+            <h3>{t}</h3>
+            <p>{p}</p>
+          </article>""" for t, p in LEKKAGE_SIGNALEN)
+    return f"""
+    <!-- ══════════════ SIGNALEN ══════════════ -->
+    <section class="signs section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Herkent u dit?</span>
+          <h2>{kop}</h2>
+          <p>{intro}</p>
+        </div>
+
+        <div class="grid">
+{items}
+        </div>
+      </div>
+    </section>
+"""
+
+
+def zoektermpagina(z: dict) -> str:
+    slug, term, soort = z["slug"], z["term"], z["soort"]
+    wa = wa_link(z["wa"])
+    lekkage = soort == "lekkage"
+    title = f"{z['h1']} | JS Techniek"
+    if lekkage:
+        description = (f"{term} aan uw platte dak? Jonathan komt zelf kijken, binnen 24 uur op uw dak met "
+                       f"diagnose, prijs en doorlooptijd. Den Helder tot Alkmaar en Hoorn. 5,0 sterren op Google.")
+    else:
+        description = (f"{term}? Nieuwe bitumen, dakleer of EPDM op uw woning, dakkapel, aanbouw of garage. "
+                       f"Jonathan komt zelf kijken en u krijgt vooraf een vaste prijs. 5,0 sterren op Google.")
+    out = head(slug, title, description, f"{term} | JS Techniek",
+               "Specialist platte daken in de Kop van Noord-Holland, van Den Helder tot Alkmaar en Hoorn.")
+    if lekkage:
+        out += hero(
+            pill_open="Nu bereikbaar voor Den Helder en omgeving",
+            h1=esc(z["h1"]), lead=z["lead"],
+            checks_=[
+                "<strong>Binnen 24 uur op uw dak</strong> met diagnose, prijs en doorlooptijd",
+                "Ook <strong>'s avonds en in het weekend</strong> bereikbaar",
+                "U weet de prijs <strong>vooraf</strong>, zonder verrassingen",
+            ],
+            img="/images/noodreparaties-1.jpeg",
+            img_alt=f"{term}: JS Techniek spoort een lekkage op in een plat dak",
+            tag_b="Binnen 24 uur op uw dak", tag_s="Rond Den Helder en Schagen vaak dezelfde dag",
+        )
+    else:
+        out += hero(
+            pill_open="Nu bereikbaar voor een afspraak",
+            h1=esc(z["h1"]), lead=z["lead"],
+            checks_=[
+                "Bitumen, dakleer, EPDM of PVC, <strong>afgestemd op uw dak</strong>",
+                "Ook op een <strong>dakkapel, aanbouw, uitbouw, garage of schuur</strong>",
+                "U weet de prijs <strong>vooraf</strong>, zonder verrassingen",
+            ],
+            img="/images/dakwerk-bitumen-aanleg.jpeg",
+            img_alt=f"{term}: JS Techniek legt nieuwe bitumen dakbedekking op een plat dak",
+            tag_b="Eerst kijken, dan een vaste prijs", tag_s="Binnen 24 uur op uw dak voor de inspectie",
+        )
+    out += trustbar()
+    if lekkage:
+        out += signalen(f"{term}: dit zien wij het vaakst",
+                        "Hoe eerder we kijken, hoe kleiner de schade blijft. Herkent u een van deze signalen, bel dan gerust.")
+        out += stappen(
+            kop=f"{term}: zo pakken wij het aan",
+            intro="U wilt vooral weten hoe erg het is en wat het kost. Die duidelijkheid krijgt u binnen een dag.",
+            stappen_=[
+                ("U belt of stuurt een foto",
+                 "Jonathan stelt een paar korte vragen en plant meteen een moment in. Een foto via WhatsApp scheelt tijd."),
+                ("Binnen 24 uur op uw dak",
+                 "We zoeken uit waar het water echt binnenkomt. Dat is vaak niet recht boven de vochtplek."),
+                ("Diagnose, prijs en doorlooptijd",
+                 "U hoort wat er nodig is en wat het kost. Kleine reparaties doen we vaak meteen."),
+            ],
+            eerlijk=EERLIJK,
+        )
+    else:
+        out += stappen(
+            kop=f"{term}: zo werken wij",
+            intro="Geen gedoe en geen verrassingen. U weet vooraf wat er gebeurt, wat het kost en hoe lang het duurt.",
+            stappen_=[
+                ("Jonathan komt kijken",
+                 "Binnen 24 uur staan we op uw dak. We bekijken de bedekking, de ondergrond, de randen en de afvoer."),
+                ("Vaste prijs en planning",
+                 "U krijgt een vaste prijs en de doorlooptijd. Met of zonder isolatie, u kiest. Daarna plannen we samen een datum."),
+                ("Nieuw dak, netjes opgeleverd",
+                 "De oude bedekking gaat eraf, de ondergrond wordt gecontroleerd en de nieuwe bedekking gaat erop, inclusief randen en afwerking."),
+            ],
+            eerlijk=("<strong>Eerlijk advies voorop:</strong> blijkt bij de inspectie dat een reparatie genoeg is, "
+                     "dan zeggen we dat. U betaalt nooit voor een nieuw dak dat u niet nodig heeft."),
+        )
+    out += scope_block(
+        "Uitsluitend platte daken",
+        ("Daar zijn we in gespecialiseerd, en daarom zijn we snel en scherp. Heeft u pannen, leien of riet "
+         "op uw dak, dan zijn wij niet de juiste partij. Dat zeggen we liever meteen."),
+    )
+    out += area(
+        "Den Helder en omgeving, tot 45 kilometer",
+        "Van de Kop van Noord-Holland tot Alkmaar en Hoorn. Staat uw plaats er niet bij maar woont u in de buurt? Bel gerust.",
+        WERKGEBIED_KERN, WERKGEBIED_REST,
+    )
+    out += reviews()
+    out += formulier(
+        slug, "lekkage" if lekkage else "vervangen",
+        kop="Laat uw nummer achter, Jonathan belt u terug",
+        tekst=("Kunt u nu niet bellen? Vul uw naam en nummer in. Jonathan belt u zo snel mogelijk terug "
+               "tijdens onze bereikbare uren en plant direct een moment in om te komen kijken."),
+        knop="Bel mij terug" if lekkage else "Bel mij terug over een nieuw dak",
+    )
+    out += faq([z["faq1"], FAQ_KOSTEN, FAQ_BEREIKBAAR, FAQ_PLAT, FAQ_GARANTIE])
+    out += slot(
+        kop=f"{esc(term)} in Den Helder en omgeving? Bel nu.",
+        tekst=("Hoe eerder we kijken, hoe kleiner de schade blijft. Binnen 24 uur op uw dak, met diagnose, prijs en doorlooptijd."
+               if lekkage else "Eerst kijken, dan een vaste prijs. U weet vooraf wat het kost en hoe lang het duurt."),
+        wa=wa,
+    )
+    out += footer(wa)
+    return out
+
+
+# ---------------------------------------------------------------------------
 # Controle: dezelfde regels die we bij elke pagina willen afdwingen
 # ---------------------------------------------------------------------------
 VERBODEN = [r"24/7", r"dag en nacht", r"24 uur per dag", r"binnen het uur", r"€", r"&euro;",
@@ -826,7 +1005,7 @@ def controleer(slug: str, s: str) -> list[str]:
         "form": '<form id="lead-form"' in s,
         "naam": 'name="naam" required' in s,
         "telefoon": 'name="telefoon" required' in s,
-        "postcode": 'name="postcode" required' in s,
+        "geen postcode": 'name="postcode"' not in s,
         "honeypot": 'name="company_url"' in s,
         "noindex": '<meta name="robots" content="noindex, follow">' in s,
         "canonical": f'<link rel="canonical" href="{SITE}/{slug}">' in s,
@@ -847,6 +1026,8 @@ def controleer(slug: str, s: str) -> list[str]:
 def main() -> int:
     paginas = {p["slug"]: plaatspagina(p) for p in PLAATSEN}
     paginas["plat-dak-laten-vervangen"] = vervangpagina()
+    for z in ZOEKTERMPAGINAS:
+        paginas[z["slug"]] = zoektermpagina(z)
     fout = False
     for slug, s in paginas.items():
         problemen = controleer(slug, s)

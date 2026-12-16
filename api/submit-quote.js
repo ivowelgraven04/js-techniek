@@ -1,6 +1,6 @@
 // Vercel serverless function: /api/submit-quote
 // Accepts both form shapes:
-//   - Google Ads LPs (/plat-dak-vervangen, /lekkage-spoed): naam + telefoon + postcode + type_werk
+//   - Google Ads LPs (/plat-dak-vervangen, /lekkage-spoed): naam + telefoon + type_werk (postcode optioneel)
 //   - Dakinspectie quiz (/gratis-dakinspectie): naam + telefoon + email + situatie + eigenaar
 //   - Plat-dak-probleem quiz (/plat-dak-probleem): naam + telefoon + situatie
 //     + eigenaar + termijn + bereikbaar (+ optioneel email). Server bepaalt de
@@ -93,7 +93,7 @@ export default async function handler(req, res) {
     if (!payload.situatie) return res.status(400).json({ error: 'Veld ontbreekt: situatie' });
     if (!payload.eigenaar) return res.status(400).json({ error: 'Veld ontbreekt: eigenaar' });
   } else {
-    if (!payload.postcode)  return res.status(400).json({ error: 'Veld ontbreekt: postcode' });
+    // Postcode is sinds 16-12-2026 optioneel: het formulier vraagt alleen naam + telefoon.
     if (!payload.type_werk) return res.status(400).json({ error: 'Veld ontbreekt: type_werk' });
   }
 
