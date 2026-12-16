@@ -863,6 +863,89 @@ ZOEKTERMPAGINAS = [
 ]
 
 
+ZOEKTERMPAGINAS += [
+    dict(slug="lekkage-plat-dak", soort="lekkage", term="Lekkage plat dak",
+         h1="Lekkage plat dak? Hulp in Den Helder en omgeving",
+         lead=("Lekkage in uw platte dak? Jonathan komt zelf kijken, zoekt waar het water echt binnenkomt en "
+               "staat binnen 24 uur op uw dak. U krijgt een diagnose, een prijs en de doorlooptijd."),
+         wa="Hallo, ik heb een lekkage in mijn platte dak. Mijn adres: ",
+         faq1=("Waarom lekt een plat dak?",
+               "Meestal door oude of beschadigde bitumen, losse naden, een slechte aansluiting bij de dakrand of "
+               "lichtkoepel, of water dat blijft staan. Het lek zit vaak niet recht boven de vochtplek. Daarom "
+               "zoeken we het eerst op het dak zelf op.")),
+    dict(slug="plat-dak-lekt", soort="lekkage", term="Plat dak lekt",
+         h1="Plat dak lekt? Hulp in Den Helder en omgeving",
+         lead=("Uw platte dak lekt? Jonathan komt zelf kijken en staat binnen 24 uur op uw dak. U krijgt een "
+               "diagnose, een prijs en de doorlooptijd, zodat u weet waar u aan toe bent."),
+         wa="Hallo, mijn platte dak lekt. Mijn adres: ",
+         faq1=("Mijn plat dak lekt, wat kan ik zelf doen?",
+               "Zet een emmer onder de lekkage, haal spullen weg en maak een foto van de plek binnen en buiten. "
+               "Ga bij regen of wind niet zelf het dak op. Stuur de foto via WhatsApp of bel, dan staan we "
+               "binnen 24 uur op uw dak.")),
+    dict(slug="aanbouw-dak-lekt", soort="lekkage", term="Dak van de aanbouw lekt",
+         h1="Dak van uw aanbouw lekt? Hulp in Den Helder en omgeving",
+         lead=("Lekt het platte dak van uw aanbouw of uitbouw? Jonathan komt zelf kijken en staat binnen 24 uur "
+               "op uw dak. Vaak zit het probleem bij de aansluiting tegen de gevel."),
+         wa="Hallo, het dak van mijn aanbouw lekt. Mijn adres: ",
+         faq1=("Waarom lekt het dak van een aanbouw zo vaak?",
+               "Bij een aanbouw zit de zwakke plek meestal bij de aansluiting tegen de gevel, bij de dakrand of "
+               "bij de afvoer. Daar werkt het dak en daar komt water het eerst achter de bedekking. Jonathan "
+               "kijkt precies daar.")),
+    dict(slug="garagedak-lekt", soort="lekkage", term="Garagedak lekt",
+         h1="Garagedak lekt? Hulp in Den Helder en omgeving",
+         lead=("Lekt het platte dak van uw garage of schuur? Jonathan komt zelf kijken en staat binnen 24 uur op "
+               "uw dak. U hoort eerlijk of repareren volstaat of dat de bedekking op is."),
+         wa="Hallo, mijn garagedak lekt. Mijn adres: ",
+         faq1=("Is repareren van een garagedak nog zinvol?",
+               "Vaak wel. Zit het lek op één plek en is de rest van de bedekking goed, dan is een reparatie genoeg. "
+               "Is de bitumen bros of lekt het op meerdere plekken, dan zegt Jonathan eerlijk dat vervangen "
+               "slimmer is.")),
+    dict(slug="dakkapel-lekt", soort="lekkage", term="Dakkapel lekt",
+         h1="Dakkapel lekt? Hulp in Den Helder en omgeving",
+         lead=("Lekt uw dakkapel? Wij repareren het platte dak van de dakkapel en de aansluitingen. Jonathan "
+               "komt zelf kijken en staat binnen 24 uur op uw dak met diagnose, prijs en doorlooptijd."),
+         wa="Hallo, mijn dakkapel lekt. Mijn adres: ",
+         faq1=("Waar lekt een dakkapel meestal?",
+               "Op het platte dak van de dakkapel, bij de dakrand of bij de aansluiting met het pannendak. Het "
+               "platte deel en de randen repareren wij. Aan pannen werken we niet; dat zeggen we meteen als het "
+               "lek daar zit.")),
+    dict(slug="lichtkoepel-lekt", soort="lekkage", term="Lichtkoepel lekt",
+         h1="Lichtkoepel lekt? Hulp in Den Helder en omgeving",
+         lead=("Lekt het rond uw lichtkoepel? Jonathan komt zelf kijken en maakt de aansluiting met het platte dak "
+               "weer waterdicht. Binnen 24 uur op uw dak met diagnose, prijs en doorlooptijd."),
+         wa="Hallo, mijn lichtkoepel lekt. Mijn adres: ",
+         faq1=("Lekt de koepel zelf of de aansluiting?",
+               "Meestal de aansluiting tussen de opstand van de koepel en de dakbedekking. Soms is de koepel zelf "
+               "gescheurd. Jonathan bekijkt het op het dak en zegt wat er nodig is.")),
+    dict(slug="daklekkage-den-helder", soort="lekkage", term="Daklekkage Den Helder",
+         h1="Daklekkage in Den Helder? Jonathan komt kijken",
+         lead=("Daklekkage in Den Helder, Julianadorp of Huisduinen? Jonathan komt zelf kijken en staat binnen "
+               "24 uur op uw platte dak. Rond Den Helder lukt het vaak nog dezelfde dag."),
+         wa="Hallo, ik heb een daklekkage in Den Helder. Mijn adres: ",
+         faq1=("Hoe snel zijn jullie in Den Helder?",
+               "Den Helder is ons kerngebied. Binnen 24 uur staan we op uw dak, vaak nog dezelfde dag. U krijgt "
+               "een diagnose, een prijs en de doorlooptijd. Dat het lek binnen 24 uur verholpen is, beloven we "
+               "niet vooraf.")),
+    dict(slug="dakleer-vervangen", soort="vervangen", term="Dakleer vervangen",
+         h1="Dakleer vervangen in Den Helder en omgeving",
+         lead=("Dakleer vervangen op uw platte dak? Jonathan komt zelf kijken, zegt eerlijk of vervangen nodig is "
+               "en geeft u vooraf een vaste prijs. Met of zonder isolatie, u kiest."),
+         wa="Hallo, ik wil het dakleer van mijn platte dak laten vervangen. Mijn adres: ",
+         faq1=("Wanneer moet dakleer vervangen worden?",
+               "Als het dakleer scheurt, bros is, opbolt of steeds op nieuwe plekken lekt. Jonathan kijkt eerst "
+               "of een reparatie nog volstaat. Vervangen adviseren we pas als het dakleer echt op is.")),
+    dict(slug="plat-dak-renoveren", soort="vervangen", term="Plat dak renoveren",
+         h1="Plat dak renoveren in Den Helder en omgeving",
+         lead=("Plat dak renoveren? Nieuwe bedekking, waar nodig een nieuwe ondergrond en desgewenst isolatie. "
+               "Jonathan komt zelf kijken en geeft u vooraf een vaste prijs."),
+         wa="Hallo, ik wil mijn platte dak laten renoveren. Mijn adres: ",
+         faq1=("Wat valt er onder een plat dak renoveren?",
+               "De oude bedekking eraf, de ondergrond controleren en waar nodig herstellen, eventueel isoleren, "
+               "nieuwe bedekking erop en de randen en afvoeren netjes afwerken. U krijgt vooraf een vaste prijs "
+               "en de doorlooptijd.")),
+]
+
+
 def signalen(kop: str, intro: str) -> str:
     items = "\n".join(f"""          <article class="sign">
             <h3>{t}</h3>
@@ -977,7 +1060,7 @@ def zoektermpagina(z: dict) -> str:
     )
     out += faq([z["faq1"], FAQ_KOSTEN, FAQ_BEREIKBAAR, FAQ_PLAT, FAQ_GARANTIE])
     out += slot(
-        kop=f"{esc(term)} in Den Helder en omgeving? Bel nu.",
+        kop=f"{esc(term)}? Bel Jonathan.",
         tekst=("Hoe eerder we kijken, hoe kleiner de schade blijft. Binnen 24 uur op uw dak, met diagnose, prijs en doorlooptijd."
                if lekkage else "Eerst kijken, dan een vaste prijs. U weet vooraf wat het kost en hoe lang het duurt."),
         wa=wa,
