@@ -49,7 +49,7 @@ elektra, EPDM als eigen dienst).
 | 33 | live 2026-12-14 | Daklekkage na zware regen: hoe kan dat? | lekkage na regen plat dak | lekkage-en-schade | noodreparaties |
 | 34 | live 2026-12-15 | SBS of APP bitumen: wat is het verschil? | sbs of app bitumen | bitumen-en-platte-daken | dakwerken |
 | 43 | live 2026-12-16 | Bitumen branden of lijmen: wat is beter? | dakleer branden of lijmen | bitumen-en-platte-daken | dakwerken |
-| 44 | open | Lekkage bij een dakkapel opsporen: waar zit het lek? | lekkage dakkapel opsporen | lekkage-en-schade | noodreparaties |
+| 44 | live 2026-12-17 | Lekkage bij een dakkapel opsporen: waar zit het lek? | lekkage dakkapel opsporen | lekkage-en-schade | noodreparaties |
 | 35 | open | Hemelwaterafvoer verstopt: wat kunt u zelf doen? | hemelwaterafvoer verstopt | zinkwerk-en-goten | zinkwerk |
 | 36 | open | Zonnepanelen op een plat dak: moet het dak eerst worden nagekeken? | zonnepanelen plat dak bitumen | bitumen-en-platte-daken | dakwerken |
 | 37 | open | Dakbedekking voor een garage of schuur: waar let u op? | dakbedekking garage | bitumen-en-platte-daken | dakwerken |
