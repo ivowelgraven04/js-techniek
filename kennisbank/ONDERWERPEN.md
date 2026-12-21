@@ -53,8 +53,10 @@ elektra, EPDM als eigen dienst).
 | 35 | live 2026-12-18 | Hemelwaterafvoer verstopt: wat kunt u zelf doen? | hemelwaterafvoer verstopt | zinkwerk-en-goten | zinkwerk |
 | 36 | live 2026-12-19 | Zonnepanelen op een plat dak: moet het dak eerst worden nagekeken? | zonnepanelen plat dak bitumen | bitumen-en-platte-daken | dakwerken |
 | 37 | live 2026-12-20 | Dakbedekking voor een garage of schuur: waar let u op? | dakbedekking garage | bitumen-en-platte-daken | dakwerken |
-| 38 | open | Mos en vuil op een plat dak: schoonmaken of laten liggen? | plat dak schoonmaken | bitumen-en-platte-daken | dakwerken |
+| 38 | live 2026-12-21 | Mos en vuil op een plat dak: schoonmaken of laten liggen? | plat dak schoonmaken | bitumen-en-platte-daken | dakwerken |
+| 47 | open | Noodreparatie aan een plat dak: wat kan er meteen en wat kost het? | noodreparatie dak | lekkage-en-schade | noodreparaties |
 | 39 | open | Lekkende naad in een zinken goot: solderen of vervangen? | zinken goot solderen | zinkwerk-en-goten | zinkwerk |
 | 40 | open | Wat controleert een dakdekker bij een inspectie van een plat dak? | inspectie plat dak | bitumen-en-platte-daken | dakwerken |
+| 48 | open | Hoe wordt een daktrim op een bitumen dak gemonteerd? | daktrim monteren bitumen | zinkwerk-en-goten | zinkwerk |
 | 45 | open | Condens in een lichtkoepel: is dat een lekkage? | condens in lichtkoepel | lekkage-en-schade | dakwerken |
 | 46 | open | Kan een plat dak in de winter worden gelegd of gerepareerd? | dakdekker winter vorst | bitumen-en-platte-daken | dakwerken |
