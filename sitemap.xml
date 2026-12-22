@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://jschoutentechniek.com/kennisbank</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -188,7 +188,7 @@
   </url>
   <url>
     <loc>https://jschoutentechniek.com/kennisbank/rubriek/lekkage-en-schade</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -197,6 +197,12 @@
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jschoutentechniek.com/kennisbank/noodreparatie-plat-dak</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jschoutentechniek.com/kennisbank/plat-dak-schoonmaken-mos-en-vuil</loc>

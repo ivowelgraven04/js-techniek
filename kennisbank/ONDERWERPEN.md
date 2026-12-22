@@ -54,7 +54,7 @@ elektra, EPDM als eigen dienst).
 | 36 | live 2026-12-19 | Zonnepanelen op een plat dak: moet het dak eerst worden nagekeken? | zonnepanelen plat dak bitumen | bitumen-en-platte-daken | dakwerken |
 | 37 | live 2026-12-20 | Dakbedekking voor een garage of schuur: waar let u op? | dakbedekking garage | bitumen-en-platte-daken | dakwerken |
 | 38 | live 2026-12-21 | Mos en vuil op een plat dak: schoonmaken of laten liggen? | plat dak schoonmaken | bitumen-en-platte-daken | dakwerken |
-| 47 | open | Noodreparatie aan een plat dak: wat kan er meteen en wat kost het? | noodreparatie dak | lekkage-en-schade | noodreparaties |
+| 47 | live 2026-12-22 | Noodreparatie aan een plat dak: wat kan er meteen en wat kost het? | noodreparatie dak | lekkage-en-schade | noodreparaties |
 | 39 | open | Lekkende naad in een zinken goot: solderen of vervangen? | zinken goot solderen | zinkwerk-en-goten | zinkwerk |
 | 40 | open | Wat controleert een dakdekker bij een inspectie van een plat dak? | inspectie plat dak | bitumen-en-platte-daken | dakwerken |
 | 48 | open | Hoe wordt een daktrim op een bitumen dak gemonteerd? | daktrim monteren bitumen | zinkwerk-en-goten | zinkwerk |
