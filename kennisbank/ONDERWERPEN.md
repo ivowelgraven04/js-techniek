@@ -58,7 +58,7 @@ elektra, EPDM als eigen dienst).
 | 39 | live 2026-12-23 | Lekkende naad in een zinken goot: solderen of vervangen? | zinken goot solderen | zinkwerk-en-goten | zinkwerk |
 | 40 | live 2026-12-24 | Wat controleert een dakdekker bij een inspectie van een plat dak? | inspectie plat dak | bitumen-en-platte-daken | dakwerken |
 | 48 | live 2026-12-25 | Hoe wordt een daktrim op een bitumen dak gemonteerd? | daktrim monteren bitumen | zinkwerk-en-goten | zinkwerk |
-| 45 | open | Condens in een lichtkoepel: is dat een lekkage? | condens in lichtkoepel | lekkage-en-schade | dakwerken |
+| 45 | live 2026-12-26 | Condens in een lichtkoepel: is dat een lekkage? | condens in lichtkoepel | lekkage-en-schade | dakwerken |
 | 46 | open | Kan een plat dak in de winter worden gelegd of gerepareerd? | dakdekker winter vorst | bitumen-en-platte-daken | dakwerken |
 | 49 | open | Wat is een noodoverloop op een plat dak en heeft u er een nodig? | noodoverloop plat dak | bitumen-en-platte-daken | dakwerken |
 | 50 | open | Hoeveel afschot moet een plat dak hebben? | afschot plat dak | bitumen-en-platte-daken | dakwerken |
