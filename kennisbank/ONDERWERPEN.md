@@ -60,8 +60,10 @@ elektra, EPDM als eigen dienst).
 | 48 | live 2026-12-25 | Hoe wordt een daktrim op een bitumen dak gemonteerd? | daktrim monteren bitumen | zinkwerk-en-goten | zinkwerk |
 | 45 | live 2026-12-26 | Condens in een lichtkoepel: is dat een lekkage? | condens in lichtkoepel | lekkage-en-schade | dakwerken |
 | 46 | live 2026-12-27 | Kan een plat dak in de winter worden gelegd of gerepareerd? | dakdekker winter vorst | bitumen-en-platte-daken | dakwerken |
-| 49 | open | Wat is een noodoverloop op een plat dak en heeft u er een nodig? | noodoverloop plat dak | bitumen-en-platte-daken | dakwerken |
+| 49 | live 2026-12-28 | Wat is een noodoverloop op een plat dak en heeft u er een nodig? | noodoverloop plat dak | bitumen-en-platte-daken | dakwerken |
+| 54 | open | Lichtstraat lekt: waar zit het lek en wat kunt u doen? | lekkage lichtstraat | lekkage-en-schade | noodreparaties |
 | 50 | open | Hoeveel afschot moet een plat dak hebben? | afschot plat dak | bitumen-en-platte-daken | dakwerken |
 | 51 | open | Wat is leislag op bitumen en waarom zit het erop? | leislag dakbedekking | bitumen-en-platte-daken | dakwerken |
 | 52 | open | Warm dak of koud dak: wat is het verschil bij een plat dak? | warm dak koud dak | bitumen-en-platte-daken | dakwerken |
 | 53 | open | Hoe lang duurt het om een plat dak te vervangen? | hoe lang duurt plat dak vervangen | bitumen-en-platte-daken | dakwerken |
+| 55 | open | Kunt u zelf dakleer leggen op een plat dak? | dakleer zelf leggen | bitumen-en-platte-daken | dakwerken |
